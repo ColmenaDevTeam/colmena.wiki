@@ -15,5 +15,16 @@ Las acciones disponibles, son el listado de acciones que se pueden realizar dent
 ---
 ## Listado de Roles de Usuario
 Para acceder al listado de roles de usuario, dirigirse a la sección _ROLES_, sub-sección _Listar Roles_.  
-![Formulario de registro de Roles de Usuario](https://...)  
+![Listado de Roles de Usuario](https://...)  
 Al acceder, puede ver el listado de roles de usuario registrados. Del lado izquierdo, está el nombre de cada uno, al centro la permisología concedida. Al lado derecho, se encuentran los botones de modificación y borrado de roles de usuario. Adicionalmente existe un botón de acceso directo al registro de nuevos Roles de Usuario
+
+---
+## Modificación de Roles de Usuario
+Para modificar un rol de usuario, debe acceder primeramente al listado de roles a través de la sección _ROLES_, sub-sección _Listar Roles_. Una vez allí, presionar el botón de modificación perteneciente al rol que se desea modificar.  
+A continuación se despliega en pantalla el formulario de edición de roles de usuario:  
+![Modificación de Roles de Usuario](https://...)  
+El formulario de modificación de roles es tan sencillo como el de registro, con la diferencia de que los datos están pre-definidos. Puede cambiar los datos que deseé, cambiar el nombre o asignar/revocar permisos.
+
+## Eliminado de Roles de Usuario
+Si se desea eliminar un rol de usuario, al igual que para modificar uno, se debe dirigir  al listado de roles a través de la sección _ROLES_, sub-sección _Listar Roles_. En el listado de roles se encuentra el botón eliminar de cada rol. Presione el botón, a continuación confirme que desea eliminar el rol.  
+![Modificación de Roles de Usuario](https://...)  
