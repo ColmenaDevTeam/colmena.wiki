@@ -27,4 +27,4 @@ El formulario de modificación de roles es tan sencillo como el de registro, con
 
 ## Eliminado de Roles de Usuario
 Si se desea eliminar un rol de usuario, al igual que para modificar uno, se debe dirigir  al listado de roles a través de la sección _ROLES_, sub-sección _Listar Roles_. En el listado de roles se encuentra el botón eliminar de cada rol. Presione el botón, a continuación confirme que desea eliminar el rol.  
-![Modificación de Roles de Usuario](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/roles/eliminar.png)  
+![Borrado de Roles de Usuario](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/roles/eliminar.png)  
