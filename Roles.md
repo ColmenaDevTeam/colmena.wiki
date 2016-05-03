@@ -8,7 +8,7 @@ Los roles de usuario permiten que, valga la redundancia, un usuario tenga determ
 El sistema viene provisto con un conjunto de Roles de Usuario registrados que podrían o no utilizarse, sin embargo, pueden crearse nuevos roles de acuerdo a las necesidades de su organización.  
 
 Para registrar Roles de Usuario, debe dirigirse en el menú a la sección _ROLES_ sub-sección _Registrar Roles_. Una vez allí, verá el formulario de registro de Roles de Usuario:  
-![Formulario de registro de Roles de Usuario]([https://github.com/username/repository/blob/master/imagenes/registro.png)  
+![Formulario de registro de Roles de Usuario]([https://github.com/ColmenaDevTeam/colmena-sgth.wiki.git/blob/master/imagenes/registro.png)  
 Ingrese en el campo _Nombre o título del Rol_ el nombre que tendrá el rol.
 Las acciones disponibles, son el listado de acciones que se pueden realizar dentro del sistema. Seleccione solo las que desea que, aquellos usuarios que tengan este rol, puedan realizar.
 
