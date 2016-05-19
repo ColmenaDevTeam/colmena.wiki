@@ -42,6 +42,7 @@ A continuación se despliega en pantalla el formulario de edición de actividade
 El formulario es similar al de registro de actividades recurrentes, sin embargo, viene con toda la información por defecto. Se deben modificar los campos deseados y dejar el resto sin modificar. A continuación se presiona el botón _Aplicar cambios_.
 > Nota: Si la actividad recurrente ya fue _lanzada_ por primera vez, no se permite editar la fecha del primer lanzamiento, si se desea realizar cambios en este campo para cambiar la cronología de la recurrencia, debe registrarse una nueva actividad recurrente y eliminarse esta.
 
+---
 ## Eliminado de Actividades recurrentes
 Si se desea eliminar actividades recurrentes, al igual que para modificar una, se debe dirigir  al listado a través de la sección _ACTIVIDADES RECURRENTES_, sub-sección _Listar Actividades Recurrentes_. En el listado se encuentra el botón eliminar de cada actividad recurrente. Presione el botón, a continuación se confirma si se desea eliminar. Otra forma de eliminar una actividad recurrente es a traves de la vista de la misma, haciendo click en el botón de acceso directo _Eliminar_.
 ![Eliminado de actividades recurrentes](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/actividades-recurrentes/eliminar.png)
