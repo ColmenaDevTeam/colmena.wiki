@@ -57,14 +57,12 @@ Una vez se accesa, puede verse el listado de usuarios, allí puede verificarse i
 ## Modificación de Usuarios
 Para modificar un usuario, debe acceder primeramente al listado a través de la sección _USUARIOS_, sub-sección _Listar usuarios_. Una vez allí, presionar el botón de modificación perteneciente al usuario que se desea modificar.
 A continuación se despliega en pantalla el formulario de modificación de usuarios.  
-![Formulario de modificacion de Usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/modificar/.png)  
+![Formulario de modificacion de Usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/modificar.png)  
 El formulario es similar al de registro, sin embargo, viene con toda la información por defecto. Se deben modificar los campos deseados y dejar el resto sin modificar. A continuación se presiona el botón _Modificar usuarios_.  
 
 ---
 ## Eliminado de Usuarios
-Si se desea eliminar usuarios, al igual que para modificar uno, se debe dirigir  al listado a través de la sección _USUARIOS_, sub-sección _Listar usuarios_. En el listado se encuentra el botón eliminar de cada usuario. Presione el botón, a continuación se confirma si se desea eliminar.
-![Eliminado de Usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/modificar/.png)
+Si se desea eliminar usuarios, al igual que para modificar uno, se debe dirigir  al listado a través de la sección _USUARIOS_, sub-sección _Listar usuarios_. En el listado se encuentra el botón eliminar de cada usuario. Presione el botón, a continuación se confirma si se desea eliminar.  
+![Eliminado de Usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/modificar.png)
 
 ---
-## Generado de reportes
-...
