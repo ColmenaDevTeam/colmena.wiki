@@ -19,6 +19,8 @@ El formulario contiene los siguientes campos:
 * **Típo de frecuencia:** El típo de frecuencia es la _frecuencia_ con la que es _lanzada_ la actividad recurrente. La misma se toma en cuenta a partir del primer _lanzamiento_.
 * **Tiempo de entrega:** El tiempo de entrega es el tiempo expresado en días que tendrán los usuarios asignados a las tareas creadas para la finalización. Esto se convierte en la `fecha estimada de entrega` de las tarea.
 * **Fecha del primer lanzamiento:** En este campo debe ingresarse la fecha en la que será _lanzada_ por primera vez la actividad recurrente. Es decir, la fecha en la que por primera vez generará tareas automáticamente. A partir de allí, se toma en cuenta la recurrencia o tipo de frecuencia para los siguientes _lanzamientos_.
+* **Detalle:** En este campo se ingresan los detalles de las tareas que serán generadas, cualquier típo de información relevante debe ser ingresada allí.
+* **Listado de usuarios:** El o los usuarios que serán responsables en las tareas generadas. Vea más en la seccion _Tareas_ de este manual.
 
 ---
 ## Listado de Actividades recurrentes
@@ -36,9 +38,9 @@ La vista contiene toda la información referente a la actividad recurrente; así
 
 ---
 ## Modificación de Actividades recurrentes
-Para modificar una actividad recurrente, debe acceder primeramente al listado a través de la sección _ACTIVIDADES RECURRENTES_, sub-sección _Listar Actividades Recurrentes_. Una vez allí, presionar el botón de modificación perteneciente al rol que se desea modificar. Una forma diferente es mediante los botones de acceso directo en la vista de actividades recurrentes.
+Para modificar una actividad recurrente, debe acceder primeramente al listado a través de la sección _ACTIVIDADES RECURRENTES_, sub-sección _Listar Actividades Recurrentes_. Una vez allí, presionar el botón de modificación perteneciente a la actividad recurrente que se desea modificar. Una forma diferente es mediante los botones de acceso directo en la vista de actividades recurrentes.
 A continuación se despliega en pantalla el formulario de edición de actividades recurrentes.
-![Modificación de Roles de Usuario](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/actividades-recurrentes/modificar.png)
+![Modificación de Actividades recurrentes](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/actividades-recurrentes/modificar.png)
 El formulario es similar al de registro de actividades recurrentes, sin embargo, viene con toda la información por defecto. Se deben modificar los campos deseados y dejar el resto sin modificar. A continuación se presiona el botón _Aplicar cambios_.
 > Nota: Si la actividad recurrente ya fue _lanzada_ por primera vez, no se permite editar la fecha del primer lanzamiento, si se desea realizar cambios en este campo para cambiar la cronología de la recurrencia, debe registrarse una nueva actividad recurrente y eliminarse esta.
 
