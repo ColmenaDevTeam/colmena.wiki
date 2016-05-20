@@ -1,1 +1,58 @@
-Módulo de usuarios
+# Usuarios
+Colmena es un sistema para la Gestión del Talento Humano, la organización que implemente este sistema debe registrar todo el personal.
+
+---
+## Ingreso al sistema
+...  
+![Formulario de ingreso](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/ingresar.png)  
+...
+
+---
+## Recuperacion de clave de acceso
+...  
+![Recuperacion de clave de acceso](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/recuperacion-clave-1.png)  
+...  
+![Recuperacion de clave de acceso](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/recuperacion-clave-2.png)  
+...  
+
+---
+## Perfil de usuario
+...  
+![Menu de opciones de  usuario](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/perfil-menu.png)  
+...  
+![Perfil de usuario](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/perfil.png)  
+...
+
+---
+> En las siguientes secciones, se describe cómo realizar las diferentes acciones disponibles para el módulo Usuarios, sin embargo, si su usuario no tiene la permisología necesaria, no podrá realizar algunas o ninguna de ellas.
+
+---
+## Registro de Usuarios
+...  
+![Formulario de registro de Usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/registrar.png)  
+...
+### Posibles errores en el registro de usuarios
+...  
+![Error de registro por email](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/error-registro-email.png)  
+...  
+
+---
+## Listado de Usuarios
+...  
+![Listado de usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/listar/.png)  
+...  
+
+---
+## Modificación de Usuarios
+...  
+![Formulario de modificacion de Usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/modificar/.png)  
+...  
+
+---
+## Eliminado de Usuarios
+...  
+![Eliminado de Usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/modificar/.png)
+
+---
+## Generado de reportes
+...
