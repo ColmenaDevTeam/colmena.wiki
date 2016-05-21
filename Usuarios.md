@@ -8,7 +8,7 @@ El formulario de ingreso al sistema es muy sencillo, consta de dos campos;
 * **Clave** allí se ingresa la clavede usuario. Si el usuario acaba de ser registrado y no sabe su clave de acceso, debe buscar el e-mail de registro que se ha enviado a su email al momento de regisrarlo; el mismo contiene un mensaje de bienvenida al sistema, la clave que generó el sistema para él y otros datos registrados.
 * **Recordarme** si el usuario desea mantener su sesión iniciada aunque cierre el sistema, deberá marcar esta casilla.  
 
-[Formulario de ingreso](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/ingresar.png)  
+![Formulario de ingreso](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/ingresar.png)  
 
 Además, a traves del menú puede acceder a la seccion _Acerca de_, donde puede ver un resumen de información referente a Colmena -SGTH, la comunidad u organización para la que fué desarrollado y sobre el equipo de desarrollo.
 
