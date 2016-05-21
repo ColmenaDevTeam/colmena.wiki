@@ -63,6 +63,4 @@ El formulario es similar al de registro, sin embargo, viene con toda la informac
 ---
 ## Eliminado de Usuarios
 Si se desea eliminar usuarios, al igual que para modificar uno, se debe dirigir  al listado a través de la sección _USUARIOS_, sub-sección _Listar usuarios_. En el listado se encuentra el botón eliminar de cada usuario. Presione el botón, a continuación se confirma si se desea eliminar.  
-![Eliminado de Usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/modificar.png)
-
----
+![Eliminado de Usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/eliminar.png)
