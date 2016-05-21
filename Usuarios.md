@@ -50,7 +50,7 @@ Si se tiene este problema al registrar usuarios más de una vez, debe contactars
 ---
 ## Listado de Usuarios
 Para acceder al listado de Tareas, dirigirse en el menú a la sección _USUARIOS_ sub-sección _Listar usuarios_.  
-![Listado de usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/listar/.png)  
+![Listado de usuarios](https://raw.githubusercontent.com/ColmenaDevTeam/colmena-sgth/master/public/img/wiki/usuarios/listar.png)  
 Una vez se accesa, puede verse el listado de usuarios, allí puede verificarse información referente a cada uno de los usuarios. Además, se encuentran los botones de modificación y eliminado de cada uno de ellos, asi como tambien para el registro y generado de reporte.
 
 ---
